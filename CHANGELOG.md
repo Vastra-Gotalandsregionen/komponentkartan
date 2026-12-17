@@ -3,7 +3,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Change-log](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
-# 16.0.0 (2026-09-15) 
+# 17.0.1 (2026-12-17)
+- Added automatically generated id attributes (data-element-id) for components: 
+  `vgr-button`
+  `vgr-dropdown`
+  `vgr-checkbox`
+  `vgr-input`
+  `vgr-datepicker`
+  `vgr-tabbutton`
+# 17.0.0 (2026-09-15) 
 - Upgraded to Angular 22.
 # 16.0.1 (2026-06-11) 
 - Removed warnings by adding $index to track in for loops for datepicker and pagination
